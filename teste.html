@@ -1,0 +1,166 @@
+# Fibonacci series up to n
+
+def fib(n):
+    a, b = 0, 1
+    while a < n:
+        print(a, end=' ')
+        a, b = b, a+b
+    print()
+    
+fib(1000)
+MuBrisa/
+├── index.html
+├── css/
+│   └── style.css
+├── img/
+│   └── logo.png
+├── js/
+│   └── script.js (opcional)
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MuBrisa - Servidor de MU Online</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="img/logo.png" alt="MuBrisa Logo" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Cadastro</a></li>
+                    <li><a href="#">Downloads</a></li>
+                    <li><a href="#">Rankings</a></li>
+                    <li><a href="#">Suporte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Bem-vindo ao MuBrisa!</h1>
+            <p>Servidor de MU Online Season 6 com eventos diários, PvP balanceado e muito mais!</p>
+            <a href="#" class="btn">Jogue Agora</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Por que jogar no MuBrisa?</h2>
+            <ul>
+                <li>✅ XP Alta / Reset Acumulativo</li>
+                <li>⚔️ PvP Equilibrado</li>
+                <li>🎁 Eventos Automáticos</li>
+                <li>💬 Suporte via Discord</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MuBrisa - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #111;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    background: #000;
+    padding: 20px 0;
+    border-bottom: 2px solid #444;
+}
+
+.logo {
+    height: 50px;
+    float: left;
+}
+
+nav {
+    float: right;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: url('../img/background.jpg') no-repeat center center/cover;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #e91e63;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.features {
+    background: #222;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+    font-size: 20px;
+}
+
+.features ul li {
+    margin: 15px 0;
+}
+
+footer {
+    background: #000;
+    padding: 20px 0;
+    text-align: center;
+    color: #999;
+}
